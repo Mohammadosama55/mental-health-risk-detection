@@ -1,0 +1,76 @@
+{
+  "ablation_results": [
+    {
+      "preprocessing_mode": "raw",
+      "model_id": "logistic_regression",
+      "val_macro_f1": 0.7854,
+      "test_accuracy": 0.7247,
+      "test_macro_f1": 0.723,
+      "test_roc_auc": 0.8264
+    },
+    {
+      "preprocessing_mode": "raw",
+      "model_id": "svm",
+      "val_macro_f1": 0.7856,
+      "test_accuracy": 0.7275,
+      "test_macro_f1": 0.7265,
+      "test_roc_auc": 0.8257
+    },
+    {
+      "preprocessing_mode": "raw",
+      "model_id": "multinomial_nb",
+      "val_macro_f1": 0.7731,
+      "test_accuracy": 0.7191,
+      "test_macro_f1": 0.7145,
+      "test_roc_auc": 0.821
+    },
+    {
+      "preprocessing_mode": "minimal",
+      "model_id": "logistic_regression",
+      "val_macro_f1": 0.783,
+      "test_accuracy": 0.7317,
+      "test_macro_f1": 0.7302,
+      "test_roc_auc": 0.8267
+    },
+    {
+      "preprocessing_mode": "minimal",
+      "model_id": "svm",
+      "val_macro_f1": 0.783,
+      "test_accuracy": 0.7289,
+      "test_macro_f1": 0.7279,
+      "test_roc_auc": 0.8263
+    },
+    {
+      "preprocessing_mode": "minimal",
+      "model_id": "multinomial_nb",
+      "val_macro_f1": 0.7886,
+      "test_accuracy": 0.7191,
+      "test_macro_f1": 0.7145,
+      "test_roc_auc": 0.8243
+    },
+    {
+      "preprocessing_mode": "full",
+      "model_id": "logistic_regression",
+      "val_macro_f1": 0.7807,
+      "test_accuracy": 0.7458,
+      "test_macro_f1": 0.7446,
+      "test_roc_auc": 0.8332
+    },
+    {
+      "preprocessing_mode": "full",
+      "model_id": "svm",
+      "val_macro_f1": 0.7787,
+      "test_accuracy": 0.743,
+      "test_macro_f1": 0.7419,
+      "test_roc_auc": 0.8318
+    },
+    {
+      "preprocessing_mode": "full",
+      "model_id": "multinomial_nb",
+      "val_macro_f1": 0.7846,
+      "test_accuracy": 0.7289,
+      "test_macro_f1": 0.7248,
+      "test_roc_auc": 0.8247
+    }
+  ]
+}

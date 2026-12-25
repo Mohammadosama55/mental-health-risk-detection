@@ -1,0 +1,105 @@
+{
+  "dataset_name": "Dreaddit (Stress Analysis in Social Media)",
+  "source_identifier": "andreagasparini/dreaddit",
+  "text_column_source": "text",
+  "label_column_source": "label",
+  "group_column_source": "post_id",
+  "subreddit_column_source": "subreddit",
+  "seed": 42,
+  "split_method": "GroupShuffleSplit(group=post_id, val_size=0.15, seed=42)",
+  "raw_counts": {
+    "train": 2838,
+    "test": 715
+  },
+  "leakage_audit": {
+    "empty_removed_train": 0,
+    "empty_removed_test": 0,
+    "duplicates_removed_within_train": 19,
+    "duplicates_removed_within_test": 0,
+    "cross_split_text_overlap_found": 3,
+    "cross_split_post_id_overlap_found": 0,
+    "cross_split_rows_removed_from_test": 3,
+    "post_split_zero_leakage_verified": true
+  },
+  "splits": {
+    "train": {
+      "n_samples": 2403,
+      "label_counts": {
+        "0": 1154,
+        "1": 1249
+      },
+      "stress_rate": 0.5198,
+      "unique_post_ids": 1980,
+      "word_len_mean": 85.8,
+      "word_len_median": 81.0,
+      "word_len_p95": 143.9,
+      "subreddit_counts": {
+        "ptsd": 494,
+        "relationships": 483,
+        "anxiety": 434,
+        "domesticviolence": 273,
+        "assistance": 233,
+        "survivorsofabuse": 190,
+        "homeless": 146,
+        "almosthomeless": 65,
+        "stress": 52,
+        "food_pantry": 33
+      }
+    },
+    "val": {
+      "n_samples": 416,
+      "label_counts": {
+        "0": 183,
+        "1": 233
+      },
+      "stress_rate": 0.5601,
+      "unique_post_ids": 350,
+      "word_len_mean": 85.3,
+      "word_len_median": 80.0,
+      "word_len_p95": 139.0,
+      "subreddit_counts": {
+        "ptsd": 87,
+        "relationships": 69,
+        "anxiety": 68,
+        "assistance": 56,
+        "survivorsofabuse": 46,
+        "domesticviolence": 42,
+        "homeless": 22,
+        "almosthomeless": 13,
+        "stress": 9,
+        "food_pantry": 4
+      }
+    },
+    "test": {
+      "n_samples": 712,
+      "label_counts": {
+        "0": 345,
+        "1": 367
+      },
+      "stress_rate": 0.5154,
+      "unique_post_ids": 584,
+      "word_len_mean": 85.39,
+      "word_len_median": 81.0,
+      "word_len_p95": 144.45,
+      "subreddit_counts": {
+        "anxiety": 147,
+        "relationships": 142,
+        "ptsd": 127,
+        "domesticviolence": 72,
+        "survivorsofabuse": 67,
+        "assistance": 66,
+        "homeless": 52,
+        "almosthomeless": 19,
+        "stress": 14,
+        "food_pantry": 6
+      }
+    }
+  },
+  "sha256": {
+    "raw_train": "7609d91cd9ed8845f54d61d35e0445d83fb8ea7566531fb3503d4f226548c396",
+    "raw_test": "df64dd3506a00b684195dcac87410f7bf6bbb88186826c6b39b8015426019088",
+    "train": "6a3733a2d143f78129257cb6663b376ec6436cc372b3af7038fec71aceb582a9",
+    "val": "e062b724ba6a949e5c66743306b876969f86a03f1f3d5abfe76166b889d41fe3",
+    "test": "1133c35334d720c60958e8b7a85ba008e5b57a64c62addc4125a6f891c073f09"
+  }
+}

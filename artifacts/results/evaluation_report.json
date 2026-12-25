@@ -1,0 +1,475 @@
+{
+  "test_samples": 712,
+  "models": [
+    {
+      "model_id": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "family": "Traditional ML",
+      "accuracy": 0.7317,
+      "precision": 0.7211,
+      "recall": 0.782,
+      "macro_f1": 0.7302,
+      "weighted_f1": 0.7309,
+      "roc_auc": 0.8267,
+      "pr_auc": 0.8445,
+      "confusion_matrix": [
+        [
+          234,
+          111
+        ],
+        [
+          80,
+          287
+        ]
+      ],
+      "accuracy_ci95": [
+        0.698,
+        0.764
+      ],
+      "macro_f1_ci95": [
+        0.6966,
+        0.7617
+      ],
+      "roc_auc_ci95": [
+        0.7946,
+        0.8545
+      ],
+      "train_time_sec": 0.456,
+      "single_inference_ms": 1.153,
+      "batch_per_sample_ms": 0.2375,
+      "model_size_mb": 0.665
+    },
+    {
+      "model_id": "svm",
+      "display_name": "Support Vector Machine",
+      "family": "Traditional ML",
+      "accuracy": 0.7289,
+      "precision": 0.7242,
+      "recall": 0.7657,
+      "macro_f1": 0.7279,
+      "weighted_f1": 0.7284,
+      "roc_auc": 0.8263,
+      "pr_auc": 0.8442,
+      "confusion_matrix": [
+        [
+          238,
+          107
+        ],
+        [
+          86,
+          281
+        ]
+      ],
+      "accuracy_ci95": [
+        0.6952,
+        0.7612
+      ],
+      "macro_f1_ci95": [
+        0.6942,
+        0.7596
+      ],
+      "roc_auc_ci95": [
+        0.7939,
+        0.8541
+      ],
+      "train_time_sec": 0.449,
+      "single_inference_ms": 3.973,
+      "batch_per_sample_ms": 0.1171,
+      "model_size_mb": 1.126
+    },
+    {
+      "model_id": "multinomial_nb",
+      "display_name": "Multinomial Naive Bayes",
+      "family": "Traditional ML",
+      "accuracy": 0.7191,
+      "precision": 0.692,
+      "recall": 0.8202,
+      "macro_f1": 0.7145,
+      "weighted_f1": 0.7157,
+      "roc_auc": 0.8243,
+      "pr_auc": 0.8414,
+      "confusion_matrix": [
+        [
+          211,
+          134
+        ],
+        [
+          66,
+          301
+        ]
+      ],
+      "accuracy_ci95": [
+        0.6854,
+        0.7514
+      ],
+      "macro_f1_ci95": [
+        0.6802,
+        0.7486
+      ],
+      "roc_auc_ci95": [
+        0.7928,
+        0.8529
+      ],
+      "train_time_sec": 0.378,
+      "single_inference_ms": 0.601,
+      "batch_per_sample_ms": 0.0682,
+      "model_size_mb": 1.009
+    },
+    {
+      "model_id": "random_forest",
+      "display_name": "Random Forest",
+      "family": "Traditional ML",
+      "accuracy": 0.7065,
+      "precision": 0.682,
+      "recall": 0.8065,
+      "macro_f1": 0.7018,
+      "weighted_f1": 0.703,
+      "roc_auc": 0.7971,
+      "pr_auc": 0.8065,
+      "confusion_matrix": [
+        [
+          207,
+          138
+        ],
+        [
+          71,
+          296
+        ]
+      ],
+      "accuracy_ci95": [
+        0.6713,
+        0.7388
+      ],
+      "macro_f1_ci95": [
+        0.6667,
+        0.7349
+      ],
+      "roc_auc_ci95": [
+        0.763,
+        0.8288
+      ],
+      "train_time_sec": 1.245,
+      "single_inference_ms": 39.439,
+      "batch_per_sample_ms": 0.1985,
+      "model_size_mb": 55.296
+    },
+    {
+      "model_id": "bilstm",
+      "display_name": "BiLSTM",
+      "family": "Deep Learning",
+      "accuracy": 0.6952,
+      "precision": 0.6744,
+      "recall": 0.7902,
+      "macro_f1": 0.6908,
+      "weighted_f1": 0.692,
+      "roc_auc": 0.7794,
+      "pr_auc": 0.7775,
+      "confusion_matrix": [
+        [
+          205,
+          140
+        ],
+        [
+          77,
+          290
+        ]
+      ],
+      "accuracy_ci95": [
+        0.6615,
+        0.7261
+      ],
+      "macro_f1_ci95": [
+        0.6567,
+        0.7219
+      ],
+      "roc_auc_ci95": [
+        0.7444,
+        0.809
+      ],
+      "train_time_sec": 9.237,
+      "single_inference_ms": 2.46,
+      "batch_per_sample_ms": 0.5008,
+      "model_size_mb": 12.216
+    },
+    {
+      "model_id": "distilbert",
+      "display_name": "DistilBERT",
+      "family": "Deep Learning (Transformer)",
+      "accuracy": 0.8048,
+      "precision": 0.7767,
+      "recall": 0.8719,
+      "macro_f1": 0.803,
+      "weighted_f1": 0.8036,
+      "roc_auc": 0.8808,
+      "pr_auc": 0.8868,
+      "confusion_matrix": [
+        [
+          253,
+          92
+        ],
+        [
+          47,
+          320
+        ]
+      ],
+      "accuracy_ci95": [
+        0.7738,
+        0.8343
+      ],
+      "macro_f1_ci95": [
+        0.7712,
+        0.8323
+      ],
+      "roc_auc_ci95": [
+        0.854,
+        0.9049
+      ],
+      "train_time_sec": 128.393,
+      "single_inference_ms": 8.606,
+      "batch_per_sample_ms": 55.3246,
+      "model_size_mb": 256.105
+    }
+  ],
+  "trad_vs_dl": {
+    "traditional_ml": {
+      "count": 4,
+      "mean_accuracy": 0.7216,
+      "mean_macro_f1": 0.7186,
+      "mean_roc_auc": 0.8186,
+      "best_model": "Logistic Regression",
+      "best_macro_f1": 0.7302
+    },
+    "deep_learning": {
+      "count": 2,
+      "mean_accuracy": 0.75,
+      "mean_macro_f1": 0.7469,
+      "mean_roc_auc": 0.8301,
+      "best_model": "DistilBERT",
+      "best_macro_f1": 0.803
+    }
+  },
+  "mcnemar_tests": {
+    "distilbert_vs_logistic_regression": {
+      "b_only_a": 107,
+      "c_only_b": 55,
+      "p_value": 5.4e-05,
+      "significant_0_05": true
+    },
+    "distilbert_vs_svm": {
+      "b_only_a": 108,
+      "c_only_b": 54,
+      "p_value": 2.7e-05,
+      "significant_0_05": true
+    },
+    "distilbert_vs_multinomial_nb": {
+      "b_only_a": 109,
+      "c_only_b": 48,
+      "p_value": 1e-06,
+      "significant_0_05": true
+    },
+    "distilbert_vs_random_forest": {
+      "b_only_a": 116,
+      "c_only_b": 46,
+      "p_value": 0.0,
+      "significant_0_05": true
+    },
+    "distilbert_vs_bilstm": {
+      "b_only_a": 127,
+      "c_only_b": 49,
+      "p_value": 0.0,
+      "significant_0_05": true
+    },
+    "bilstm_vs_logistic_regression": {
+      "b_only_a": 63,
+      "c_only_b": 89,
+      "p_value": 0.042229,
+      "significant_0_05": true
+    }
+  },
+  "error_analysis": {
+    "analyzed_model": "distilbert",
+    "total_test_samples": 712,
+    "total_errors": 139,
+    "false_positives": 92,
+    "false_negatives": 47,
+    "unanimous_errors_across_all_6_models": 57,
+    "subreddit_breakdown": [
+      {
+        "subreddit": "survivorsofabuse",
+        "n_samples": 67,
+        "accuracy": 0.7313,
+        "macro_f1": 0.7313,
+        "false_positives": 14,
+        "false_negatives": 4
+      },
+      {
+        "subreddit": "relationships",
+        "n_samples": 142,
+        "accuracy": 0.7324,
+        "macro_f1": 0.7305,
+        "false_positives": 24,
+        "false_negatives": 14
+      },
+      {
+        "subreddit": "homeless",
+        "n_samples": 52,
+        "accuracy": 0.75,
+        "macro_f1": 0.7454,
+        "false_positives": 11,
+        "false_negatives": 2
+      },
+      {
+        "subreddit": "stress",
+        "n_samples": 14,
+        "accuracy": 0.7857,
+        "macro_f1": 0.7544,
+        "false_positives": 1,
+        "false_negatives": 2
+      },
+      {
+        "subreddit": "domesticviolence",
+        "n_samples": 72,
+        "accuracy": 0.8194,
+        "macro_f1": 0.7947,
+        "false_positives": 8,
+        "false_negatives": 5
+      },
+      {
+        "subreddit": "ptsd",
+        "n_samples": 127,
+        "accuracy": 0.8268,
+        "macro_f1": 0.8066,
+        "false_positives": 13,
+        "false_negatives": 9
+      },
+      {
+        "subreddit": "food_pantry",
+        "n_samples": 6,
+        "accuracy": 0.8333,
+        "macro_f1": 0.8286,
+        "false_positives": 1,
+        "false_negatives": 0
+      },
+      {
+        "subreddit": "almosthomeless",
+        "n_samples": 19,
+        "accuracy": 0.8421,
+        "macro_f1": 0.8348,
+        "false_positives": 1,
+        "false_negatives": 2
+      },
+      {
+        "subreddit": "anxiety",
+        "n_samples": 147,
+        "accuracy": 0.8435,
+        "macro_f1": 0.8347,
+        "false_positives": 17,
+        "false_negatives": 6
+      },
+      {
+        "subreddit": "assistance",
+        "n_samples": 66,
+        "accuracy": 0.9242,
+        "macro_f1": 0.9116,
+        "false_positives": 2,
+        "false_negatives": 3
+      }
+    ],
+    "length_bucket_breakdown": [
+      {
+        "word_len_bucket": "<=50",
+        "n_samples": 62,
+        "accuracy": 0.871
+      },
+      {
+        "word_len_bucket": "51-100",
+        "n_samples": 470,
+        "accuracy": 0.8064
+      },
+      {
+        "word_len_bucket": "101-150",
+        "n_samples": 153,
+        "accuracy": 0.7843
+      },
+      {
+        "word_len_bucket": ">150",
+        "n_samples": 27,
+        "accuracy": 0.7407
+      }
+    ],
+    "high_confidence_false_positives": [
+      {
+        "subreddit": "homeless",
+        "word_len": 66,
+        "true_label": 0,
+        "pred_prob": 0.9825000166893005,
+        "excerpt": "the curfew at the shelter keeps me grounded and safe from myself. the rules and the structure with morning routine even though i've just felt it for one day, has already boosted me..."
+      },
+      {
+        "subreddit": "relationships",
+        "word_len": 74,
+        "true_label": 0,
+        "pred_prob": 0.9800000190734863,
+        "excerpt": "none of the issues we discuss get addressed. 6) after a while, i get really pissed, my significant other gets angry with me over some issue, and she ends up breaking up with me. i ..."
+      },
+      {
+        "subreddit": "ptsd",
+        "word_len": 88,
+        "true_label": 0,
+        "pred_prob": 0.9783999919891357,
+        "excerpt": "i feel like i am just being written off because of my diagnosis before anyone even tries to look into it and see if anything else might be at play. i'd just as soon not say anythin..."
+      },
+      {
+        "subreddit": "survivorsofabuse",
+        "word_len": 59,
+        "true_label": 0,
+        "pred_prob": 0.9775000214576721,
+        "excerpt": "i sent a respectful email to my primary psychiatrist explaining my thoughts on how it was inappropriate to have paterno's picture prominently displayed. am i fucked up in the head ..."
+      },
+      {
+        "subreddit": "homeless",
+        "word_len": 90,
+        "true_label": 0,
+        "pred_prob": 0.9733999967575073,
+        "excerpt": "well, 18 years of being in and out of hospitals, treatment and addiction finally caught up to me. this is my first time homeless and it's scary but i'm grateful for the bright ligh..."
+      }
+    ],
+    "high_confidence_false_negatives": [
+      {
+        "subreddit": "relationships",
+        "word_len": 131,
+        "true_label": 1,
+        "pred_prob": 0.020800000056624413,
+        "excerpt": "he is our little angel and we are both gaga for him, but money has been extraordinary tight, adjusting to parent life and sleep deprivation has been tough for both of us. we were f..."
+      },
+      {
+        "subreddit": "relationships",
+        "word_len": 72,
+        "true_label": 1,
+        "pred_prob": 0.023800000548362732,
+        "excerpt": "maybe anyone with a history of abuse or trauma can tell me if there are particular things to be sensitive to here: i tried to be supportive but obviously failed in the end here. sh..."
+      },
+      {
+        "subreddit": "stress",
+        "word_len": 40,
+        "true_label": 1,
+        "pred_prob": 0.026399999856948853,
+        "excerpt": "we had 2 classes together, so we spent a few hours together most days working through problem sets. this next semester, i won't even have that. i'll probably be in more isolation t..."
+      },
+      {
+        "subreddit": "relationships",
+        "word_len": 50,
+        "true_label": 1,
+        "pred_prob": 0.0284000001847744,
+        "excerpt": "she told me that things had to go back to where we were before we ever went to the concert. i agreed, and stopped talking to her aside from professional responsibilities. now... in..."
+      },
+      {
+        "subreddit": "ptsd",
+        "word_len": 91,
+        "true_label": 1,
+        "pred_prob": 0.030300000682473183,
+        "excerpt": "i would like to reach out for help from someone supportive before an episode becomes too intense to ask for help. i would like to acknowledge the symptoms and temporary nature of t..."
+      }
+    ]
+  }
+}

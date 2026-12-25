@@ -1,0 +1,10 @@
+preprocessing_mode,model_id,val_macro_f1,test_accuracy,test_macro_f1,test_roc_auc
+raw,logistic_regression,0.7854,0.7247,0.723,0.8264
+raw,svm,0.7856,0.7275,0.7265,0.8257
+raw,multinomial_nb,0.7731,0.7191,0.7145,0.821
+minimal,logistic_regression,0.783,0.7317,0.7302,0.8267
+minimal,svm,0.783,0.7289,0.7279,0.8263
+minimal,multinomial_nb,0.7886,0.7191,0.7145,0.8243
+full,logistic_regression,0.7807,0.7458,0.7446,0.8332
+full,svm,0.7787,0.743,0.7419,0.8318
+full,multinomial_nb,0.7846,0.7289,0.7248,0.8247

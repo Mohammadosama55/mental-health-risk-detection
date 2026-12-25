@@ -1,0 +1,226 @@
+{
+  "logistic_regression": {
+    "best_params": {
+      "C": 4.0
+    },
+    "val_macro_f1": 0.783,
+    "tuning_log": [
+      {
+        "C": 0.25,
+        "val_macro_f1": 0.78,
+        "train_sec": 0.402
+      },
+      {
+        "C": 0.5,
+        "val_macro_f1": 0.781,
+        "train_sec": 0.388
+      },
+      {
+        "C": 1.0,
+        "val_macro_f1": 0.7722,
+        "train_sec": 0.392
+      },
+      {
+        "C": 2.0,
+        "val_macro_f1": 0.7823,
+        "train_sec": 0.432
+      },
+      {
+        "C": 4.0,
+        "val_macro_f1": 0.783,
+        "train_sec": 0.456
+      }
+    ],
+    "best_config_train_sec": 0.456,
+    "total_tuning_sec": 2.073,
+    "model_size_mb": 0.665,
+    "tfidf_config": {
+      "max_features": 15000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "sublinear_tf": true
+    },
+    "preprocessing": "minimal"
+  },
+  "svm": {
+    "best_params": {
+      "C": 0.5
+    },
+    "val_macro_f1": 0.783,
+    "tuning_log": [
+      {
+        "C": 0.1,
+        "val_macro_f1": 0.7812,
+        "train_sec": 0.403
+      },
+      {
+        "C": 0.25,
+        "val_macro_f1": 0.7756,
+        "train_sec": 0.426
+      },
+      {
+        "C": 0.5,
+        "val_macro_f1": 0.783,
+        "train_sec": 0.449
+      },
+      {
+        "C": 1.0,
+        "val_macro_f1": 0.7761,
+        "train_sec": 0.447
+      },
+      {
+        "C": 2.0,
+        "val_macro_f1": 0.7712,
+        "train_sec": 0.477
+      }
+    ],
+    "best_config_train_sec": 0.449,
+    "total_tuning_sec": 2.206,
+    "model_size_mb": 1.126,
+    "tfidf_config": {
+      "max_features": 15000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "sublinear_tf": true
+    },
+    "preprocessing": "minimal"
+  },
+  "multinomial_nb": {
+    "best_params": {
+      "alpha": 0.1
+    },
+    "val_macro_f1": 0.7886,
+    "tuning_log": [
+      {
+        "alpha": 0.1,
+        "val_macro_f1": 0.7886,
+        "train_sec": 0.378
+      },
+      {
+        "alpha": 0.25,
+        "val_macro_f1": 0.7789,
+        "train_sec": 0.374
+      },
+      {
+        "alpha": 0.5,
+        "val_macro_f1": 0.7657,
+        "train_sec": 0.368
+      },
+      {
+        "alpha": 1.0,
+        "val_macro_f1": 0.7555,
+        "train_sec": 0.374
+      },
+      {
+        "alpha": 2.0,
+        "val_macro_f1": 0.6996,
+        "train_sec": 0.375
+      }
+    ],
+    "best_config_train_sec": 0.378,
+    "total_tuning_sec": 1.871,
+    "model_size_mb": 1.009,
+    "tfidf_config": {
+      "max_features": 15000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "sublinear_tf": true
+    },
+    "preprocessing": "minimal"
+  },
+  "random_forest": {
+    "best_params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 2
+    },
+    "val_macro_f1": 0.7692,
+    "tuning_log": [
+      {
+        "n_estimators": 300,
+        "max_depth": 16,
+        "min_samples_leaf": 1,
+        "val_macro_f1": 0.7534,
+        "train_sec": 1.11
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "val_macro_f1": 0.7542,
+        "train_sec": 1.108
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 32,
+        "min_samples_leaf": 1,
+        "val_macro_f1": 0.7368,
+        "train_sec": 1.164
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 32,
+        "min_samples_leaf": 2,
+        "val_macro_f1": 0.7591,
+        "train_sec": 1.315
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "val_macro_f1": 0.7578,
+        "train_sec": 1.19
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "val_macro_f1": 0.7692,
+        "train_sec": 1.245
+      }
+    ],
+    "seed_results": [
+      {
+        "seed": 42,
+        "val_macro_f1": 0.7692,
+        "train_sec": 1.19
+      },
+      {
+        "seed": 123,
+        "val_macro_f1": 0.7676,
+        "train_sec": 1.125
+      },
+      {
+        "seed": 2026,
+        "val_macro_f1": 0.7529,
+        "train_sec": 1.22
+      }
+    ],
+    "best_config_train_sec": 1.245,
+    "total_tuning_sec": 10.676,
+    "model_size_mb": 55.296,
+    "tfidf_config": {
+      "max_features": 15000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "sublinear_tf": true
+    },
+    "preprocessing": "minimal"
+  }
+}

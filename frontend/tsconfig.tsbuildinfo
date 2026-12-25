@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/pages/analyzepage.tsx","./src/pages/comparisonpage.tsx","./src/pages/ethicspage.tsx","./src/pages/findingspage.tsx","./src/pages/homepage.tsx","./src/pages/methodologypage.tsx","./src/pages/xaipage.tsx"],"version":"5.9.3"}

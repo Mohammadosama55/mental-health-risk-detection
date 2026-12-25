@@ -1,0 +1,1156 @@
+{
+  "summary_by_model": {
+    "logistic_regression": {
+      "n_audited": 24,
+      "lime_vs_shap_jaccard_top5_mean": 0.2831,
+      "lime_vs_shap_jaccard_top5_std": 0.1375,
+      "lime_vs_shap_spearman_mean": 0.4958,
+      "n_spearman_pairs": 24,
+      "lime_seed_stability_jaccard5_mean": 0.6716,
+      "lime_comprehensiveness_mean": 0.2617,
+      "shap_comprehensiveness_mean": 0.1751,
+      "lime_avg_sec": 0.036,
+      "shap_avg_sec": 0.051
+    },
+    "distilbert": {
+      "n_audited": 24,
+      "lime_vs_shap_jaccard_top5_mean": 0.2874,
+      "lime_vs_shap_jaccard_top5_std": 0.1853,
+      "lime_vs_shap_spearman_mean": 0.5031,
+      "n_spearman_pairs": 19,
+      "lime_seed_stability_jaccard5_mean": 0.5116,
+      "lime_comprehensiveness_mean": 0.6004,
+      "shap_comprehensiveness_mean": 0.3733,
+      "lime_avg_sec": 2.458,
+      "shap_avg_sec": 0.625
+    }
+  },
+  "global_linear_features": {
+    "top_stress_terms": [
+      {
+        "term": "me",
+        "coef": 5.5271
+      },
+      {
+        "term": "my",
+        "coef": 4.6368
+      },
+      {
+        "term": "feel",
+        "coef": 3.3278
+      },
+      {
+        "term": "even",
+        "coef": 3.1772
+      },
+      {
+        "term": "anxiety",
+        "coef": 3.0427
+      },
+      {
+        "term": "what to",
+        "coef": 2.8995
+      },
+      {
+        "term": "just",
+        "coef": 2.8386
+      },
+      {
+        "term": "fucking",
+        "coef": 2.8106
+      },
+      {
+        "term": "myself",
+        "coef": 2.7874
+      },
+      {
+        "term": "because",
+        "coef": 2.7278
+      },
+      {
+        "term": "to do",
+        "coef": 2.7026
+      },
+      {
+        "term": "am",
+        "coef": 2.6838
+      },
+      {
+        "term": "what",
+        "coef": 2.3571
+      },
+      {
+        "term": "hate",
+        "coef": 2.336
+      },
+      {
+        "term": "no",
+        "coef": 2.2265
+      },
+      {
+        "term": "scared",
+        "coef": 2.1947
+      },
+      {
+        "term": "don know",
+        "coef": 2.1937
+      },
+      {
+        "term": "need",
+        "coef": 2.187
+      },
+      {
+        "term": "days",
+        "coef": 2.1742
+      },
+      {
+        "term": "don",
+        "coef": 2.166
+      }
+    ],
+    "top_no_stress_terms": [
+      {
+        "term": "you",
+        "coef": -2.9353
+      },
+      {
+        "term": "met",
+        "coef": -2.774
+      },
+      {
+        "term": "we",
+        "coef": -2.4882
+      },
+      {
+        "term": "she",
+        "coef": -2.0619
+      },
+      {
+        "term": "url",
+        "coef": -2.0556
+      },
+      {
+        "term": "more",
+        "coef": -2.0357
+      },
+      {
+        "term": "her",
+        "coef": -2.0142
+      },
+      {
+        "term": "your",
+        "coef": -1.9746
+      },
+      {
+        "term": "great",
+        "coef": -1.9658
+      },
+      {
+        "term": "those",
+        "coef": -1.9495
+      },
+      {
+        "term": "would",
+        "coef": -1.9456
+      },
+      {
+        "term": "free",
+        "coef": -1.8926
+      },
+      {
+        "term": "years",
+        "coef": -1.8733
+      },
+      {
+        "term": "for",
+        "coef": -1.8449
+      },
+      {
+        "term": "first",
+        "coef": -1.8147
+      },
+      {
+        "term": "for the",
+        "coef": -1.7773
+      },
+      {
+        "term": "helped",
+        "coef": -1.6738
+      },
+      {
+        "term": "thank",
+        "coef": -1.6048
+      },
+      {
+        "term": "food",
+        "coef": -1.6034
+      },
+      {
+        "term": "good",
+        "coef": -1.5927
+      }
+    ]
+  },
+  "sample_explanations": [
+    {
+      "model_id": "distilbert",
+      "subreddit": "almosthomeless",
+      "true_label": 1,
+      "pred_label": 1,
+      "prob_stress": 0.9699,
+      "is_correct": true,
+      "excerpt": "good news is that my application for public housing was accepted. bad news is that it will take up to six months for anything to open up for me. more bad news is that i didn\u2019t know until today that my friend had to report me living with her to her landlady as ...",
+      "lime": [
+        {
+          "token": "bad",
+          "weight": 0.3054
+        },
+        {
+          "token": "i",
+          "weight": 0.27342
+        },
+        {
+          "token": "hit",
+          "weight": 0.19077
+        },
+        {
+          "token": "me",
+          "weight": 0.1668
+        },
+        {
+          "token": "wall",
+          "weight": 0.11909
+        },
+        {
+          "token": "my",
+          "weight": 0.11405
+        },
+        {
+          "token": "have",
+          "weight": 0.09932
+        },
+        {
+          "token": "until",
+          "weight": 0.08938
+        }
+      ],
+      "shap": [
+        {
+          "token": "hit",
+          "weight": 0.14422
+        },
+        {
+          "token": "to",
+          "weight": 0.09858
+        },
+        {
+          "token": "bad",
+          "weight": 0.09174
+        },
+        {
+          "token": "a",
+          "weight": 0.0729
+        },
+        {
+          "token": "have",
+          "weight": 0.07263
+        },
+        {
+          "token": "me",
+          "weight": 0.04483
+        },
+        {
+          "token": "wall",
+          "weight": 0.04096
+        },
+        {
+          "token": "accepted",
+          "weight": 0.04019
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.9338,
+      "shap_faithfulness_drop": 0.7029
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "assistance",
+      "true_label": 1,
+      "pred_label": 1,
+      "prob_stress": 0.9249,
+      "is_correct": true,
+      "excerpt": "i am at a high risk for homelessness. i have now hired a lawyer. update 4/26/2018 i just found out my vitamin d level was super low and i am now on therapy to get that boosted to normal. i also have just been prescribed gabapentin for nerve pain and i will see...",
+      "lime": [
+        {
+          "token": "i",
+          "weight": 0.44376
+        },
+        {
+          "token": "am",
+          "weight": 0.21275
+        },
+        {
+          "token": "risk",
+          "weight": 0.19985
+        },
+        {
+          "token": "a",
+          "weight": 0.10975
+        },
+        {
+          "token": "on",
+          "weight": 0.09116
+        },
+        {
+          "token": "at",
+          "weight": 0.08448
+        },
+        {
+          "token": "that",
+          "weight": -0.06603
+        },
+        {
+          "token": "high",
+          "weight": 0.05735
+        }
+      ],
+      "shap": [
+        {
+          "token": "risk",
+          "weight": 0.24702
+        },
+        {
+          "token": "am",
+          "weight": 0.24222
+        },
+        {
+          "token": "high",
+          "weight": 0.12712
+        },
+        {
+          "token": "i",
+          "weight": 0.11664
+        },
+        {
+          "token": "homelessness",
+          "weight": 0.03086
+        },
+        {
+          "token": "for",
+          "weight": 0.03
+        },
+        {
+          "token": "arthritis",
+          "weight": 0.02969
+        },
+        {
+          "token": "at",
+          "weight": 0.02603
+        }
+      ],
+      "jaccard_top5": 0.4286,
+      "lime_faithfulness_drop": 0.897,
+      "shap_faithfulness_drop": 0.897
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "ptsd",
+      "true_label": 1,
+      "pred_label": 1,
+      "prob_stress": 0.9125,
+      "is_correct": true,
+      "excerpt": "he also tortured me in several other ways, like subduing me and pressing his knee into my temple or heatbutting me in the nose as a way to start a fight. i started taking martial arts and self defense classes and i started retaliating against him, when i was a...",
+      "lime": [
+        {
+          "token": "me",
+          "weight": 0.19308
+        },
+        {
+          "token": "relentless",
+          "weight": 0.1388
+        },
+        {
+          "token": "i",
+          "weight": 0.134
+        },
+        {
+          "token": "tortured",
+          "weight": 0.12728
+        },
+        {
+          "token": "he",
+          "weight": -0.10951
+        },
+        {
+          "token": "whole",
+          "weight": 0.10508
+        },
+        {
+          "token": "mom",
+          "weight": 0.08703
+        },
+        {
+          "token": "choke",
+          "weight": 0.08646
+        }
+      ],
+      "shap": [
+        {
+          "token": "tortured",
+          "weight": 0.16231
+        },
+        {
+          "token": "me",
+          "weight": 0.08332
+        },
+        {
+          "token": "my",
+          "weight": 0.05228
+        },
+        {
+          "token": "the",
+          "weight": 0.04986
+        },
+        {
+          "token": "blood",
+          "weight": 0.04795
+        },
+        {
+          "token": "and",
+          "weight": 0.04682
+        },
+        {
+          "token": "was",
+          "weight": 0.04592
+        },
+        {
+          "token": "room",
+          "weight": 0.03324
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.6406,
+      "shap_faithfulness_drop": 0.2861
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "anxiety",
+      "true_label": 1,
+      "pred_label": 1,
+      "prob_stress": 0.8885,
+      "is_correct": true,
+      "excerpt": "however, my mind is set on the possibility of diabetes or ms as an explanation for my symptoms. my depersonalization has come back strong and i've felt very tired recently and i don't know what is symptoms are causing/caused by other ones. i've been anxious th...",
+      "lime": [
+        {
+          "token": "i",
+          "weight": 0.31968
+        },
+        {
+          "token": "my",
+          "weight": 0.27517
+        },
+        {
+          "token": "tired",
+          "weight": 0.20219
+        },
+        {
+          "token": "anxious",
+          "weight": 0.14611
+        },
+        {
+          "token": "reference",
+          "weight": -0.11712
+        },
+        {
+          "token": "felt",
+          "weight": -0.11184
+        },
+        {
+          "token": "ve",
+          "weight": 0.09132
+        },
+        {
+          "token": "don",
+          "weight": 0.0859
+        }
+      ],
+      "shap": [
+        {
+          "token": "tired",
+          "weight": 0.20175
+        },
+        {
+          "token": "recently",
+          "weight": 0.09492
+        },
+        {
+          "token": "is",
+          "weight": 0.08287
+        },
+        {
+          "token": "my",
+          "weight": 0.08144
+        },
+        {
+          "token": "mind",
+          "weight": 0.063
+        },
+        {
+          "token": "i",
+          "weight": 0.04642
+        },
+        {
+          "token": "don'",
+          "weight": 0.04642
+        },
+        {
+          "token": "what",
+          "weight": 0.03977
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.7866,
+      "shap_faithfulness_drop": 0.6187
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "domesticviolence",
+      "true_label": 1,
+      "pred_label": 1,
+      "prob_stress": 0.973,
+      "is_correct": true,
+      "excerpt": "i go from living happily, almost as if that part of my life didn't happen, to being floored by pain. i feel guilty to myself for how strong the reactions are so many years later. i feel guilty to my partner who has to deal with it even though he's not the one ...",
+      "lime": [
+        {
+          "token": "guilty",
+          "weight": 0.16609
+        },
+        {
+          "token": "i",
+          "weight": 0.16186
+        },
+        {
+          "token": "scared",
+          "weight": 0.12124
+        },
+        {
+          "token": "pain",
+          "weight": 0.11274
+        },
+        {
+          "token": "floored",
+          "weight": 0.10959
+        },
+        {
+          "token": "m",
+          "weight": 0.10761
+        },
+        {
+          "token": "away",
+          "weight": 0.0867
+        },
+        {
+          "token": "happily",
+          "weight": -0.04981
+        }
+      ],
+      "shap": [
+        {
+          "token": "guilty",
+          "weight": 0.13285
+        },
+        {
+          "token": "i",
+          "weight": 0.09756
+        },
+        {
+          "token": "feel",
+          "weight": 0.08849
+        },
+        {
+          "token": "floored",
+          "weight": 0.08703
+        },
+        {
+          "token": "scared",
+          "weight": 0.08615
+        },
+        {
+          "token": "my",
+          "weight": 0.0484
+        },
+        {
+          "token": "to",
+          "weight": 0.04174
+        },
+        {
+          "token": "pain",
+          "weight": 0.04103
+        }
+      ],
+      "jaccard_top5": 0.6667,
+      "lime_faithfulness_drop": 0.7399,
+      "shap_faithfulness_drop": 0.2939
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "anxiety",
+      "true_label": 1,
+      "pred_label": 1,
+      "prob_stress": 0.9748,
+      "is_correct": true,
+      "excerpt": "i have tried every basic medicine like prozac, zoloft, etc. right now i take 15 of buspar twice a day, effexor 150 once, and 30 of vyanse twice a day. i can\u2019t get out of bed or do anything without vyvanse even though it lasts maybe 5 hours. ican sorta tell a d...",
+      "lime": [
+        {
+          "token": "panic",
+          "weight": 0.14065
+        },
+        {
+          "token": "i",
+          "weight": 0.14061
+        },
+        {
+          "token": "anxiety",
+          "weight": 0.12457
+        },
+        {
+          "token": "my",
+          "weight": 0.11615
+        },
+        {
+          "token": "nothing",
+          "weight": 0.10599
+        },
+        {
+          "token": "hours",
+          "weight": 0.10452
+        },
+        {
+          "token": "severe",
+          "weight": 0.09503
+        },
+        {
+          "token": "now",
+          "weight": 0.05468
+        }
+      ],
+      "shap": [
+        {
+          "token": "panic",
+          "weight": 0.23836
+        },
+        {
+          "token": "severe",
+          "weight": 0.14892
+        },
+        {
+          "token": "attacks",
+          "weight": 0.08049
+        },
+        {
+          "token": "anxiety",
+          "weight": 0.06417
+        },
+        {
+          "token": "almost",
+          "weight": 0.06417
+        },
+        {
+          "token": "still",
+          "weight": 0.05469
+        },
+        {
+          "token": "i",
+          "weight": 0.04679
+        },
+        {
+          "token": "get",
+          "weight": 0.03282
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.919,
+      "shap_faithfulness_drop": 0.1608
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "anxiety",
+      "true_label": 0,
+      "pred_label": 0,
+      "prob_stress": 0.0239,
+      "is_correct": true,
+      "excerpt": "so this is a new dynamic i am learning, and attempting to exercise patience with. but sometimes i message her pictures of animals or just something about my day. even if she doesn't respond, i don't mind. i just like to share. i don't want to bombard her with ...",
+      "lime": [
+        {
+          "token": "learning",
+          "weight": -0.0103
+        },
+        {
+          "token": "i",
+          "weight": 0.00905
+        },
+        {
+          "token": "dynamic",
+          "weight": -0.00805
+        },
+        {
+          "token": "like",
+          "weight": -0.00728
+        },
+        {
+          "token": "attempting",
+          "weight": 0.00722
+        },
+        {
+          "token": "share",
+          "weight": -0.00679
+        },
+        {
+          "token": "a",
+          "weight": -0.00652
+        },
+        {
+          "token": "my",
+          "weight": 0.00322
+        }
+      ],
+      "shap": [
+        {
+          "token": "pressure",
+          "weight": 0.05514
+        },
+        {
+          "token": "don'",
+          "weight": -0.01889
+        },
+        {
+          "token": "mind",
+          "weight": -0.01679
+        },
+        {
+          "token": "her",
+          "weight": -0.01545
+        },
+        {
+          "token": "share",
+          "weight": -0.01482
+        },
+        {
+          "token": "respond",
+          "weight": 0.0143
+        },
+        {
+          "token": "feel",
+          "weight": 0.01335
+        },
+        {
+          "token": "make",
+          "weight": -0.01286
+        }
+      ],
+      "jaccard_top5": 0.0,
+      "lime_faithfulness_drop": 0.06,
+      "shap_faithfulness_drop": 0.0294
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "anxiety",
+      "true_label": 0,
+      "pred_label": 0,
+      "prob_stress": 0.0979,
+      "is_correct": true,
+      "excerpt": "like sleep would never be a simple thing for me. so recently, i accidentally fell asleep at 8pm and i found myself awake around 4am. i immediately felt like i had screwed myself. my instinct was to try to go back to sleep but i decided, for whatever reason, no...",
+      "lime": [
+        {
+          "token": "screwed",
+          "weight": 0.32086
+        },
+        {
+          "token": "amazing",
+          "weight": -0.28166
+        },
+        {
+          "token": "was",
+          "weight": -0.13644
+        },
+        {
+          "token": "decided",
+          "weight": -0.11193
+        },
+        {
+          "token": "i",
+          "weight": 0.10988
+        },
+        {
+          "token": "recently",
+          "weight": -0.08157
+        },
+        {
+          "token": "found",
+          "weight": -0.07523
+        },
+        {
+          "token": "felt",
+          "weight": 0.07066
+        }
+      ],
+      "shap": [
+        {
+          "token": "screwed",
+          "weight": 0.19066
+        },
+        {
+          "token": "myself",
+          "weight": 0.1455
+        },
+        {
+          "token": "amazing",
+          "weight": -0.12623
+        },
+        {
+          "token": "was",
+          "weight": -0.09667
+        },
+        {
+          "token": "i",
+          "weight": -0.08054
+        },
+        {
+          "token": "decided",
+          "weight": -0.05077
+        },
+        {
+          "token": "my",
+          "weight": 0.04467
+        },
+        {
+          "token": "instinct",
+          "weight": 0.04467
+        }
+      ],
+      "jaccard_top5": 0.6667,
+      "lime_faithfulness_drop": 0.8763,
+      "shap_faithfulness_drop": 0.8163
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "ptsd",
+      "true_label": 0,
+      "pred_label": 0,
+      "prob_stress": 0.0981,
+      "is_correct": true,
+      "excerpt": "and i'm feeling continuously happy for the first time in a long time. but i'm pretty sure it seems crazy to anyone watching. in short: has anyone recovered from trauma and felt this way? has anyone developed schizophrenia or a bipolar disorder and felt this wa...",
+      "lime": [
+        {
+          "token": "happy",
+          "weight": -0.20573
+        },
+        {
+          "token": "m",
+          "weight": 0.08988
+        },
+        {
+          "token": "crazy",
+          "weight": 0.08684
+        },
+        {
+          "token": "i",
+          "weight": 0.08193
+        },
+        {
+          "token": "but",
+          "weight": -0.0754
+        },
+        {
+          "token": "disorder",
+          "weight": 0.0525
+        },
+        {
+          "token": "felt",
+          "weight": -0.05149
+        },
+        {
+          "token": "first",
+          "weight": -0.05031
+        }
+      ],
+      "shap": [
+        {
+          "token": "happy",
+          "weight": -0.07716
+        },
+        {
+          "token": "disorder",
+          "weight": 0.03475
+        },
+        {
+          "token": "for",
+          "weight": -0.02921
+        },
+        {
+          "token": "feeling",
+          "weight": 0.02773
+        },
+        {
+          "token": "m",
+          "weight": 0.02609
+        },
+        {
+          "token": "i'",
+          "weight": 0.02605
+        },
+        {
+          "token": "continuously",
+          "weight": 0.02231
+        },
+        {
+          "token": "crazy",
+          "weight": 0.02093
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.6685,
+      "shap_faithfulness_drop": 0.716
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "ptsd",
+      "true_label": 0,
+      "pred_label": 0,
+      "prob_stress": 0.0339,
+      "is_correct": true,
+      "excerpt": "even though those we hold in the highest regard appear to be fine, they may be struggling inside. with the ptsd project, i want to show how post traumatic stress disorder - ptsd - effects military veterans, first responders, and family of those who are effecte...",
+      "lime": [
+        {
+          "token": "may",
+          "weight": -0.06833
+        },
+        {
+          "token": "struggling",
+          "weight": 0.05676
+        },
+        {
+          "token": "how",
+          "weight": -0.02593
+        },
+        {
+          "token": "in",
+          "weight": -0.02289
+        },
+        {
+          "token": "effects",
+          "weight": -0.02152
+        },
+        {
+          "token": "post",
+          "weight": -0.01845
+        },
+        {
+          "token": "do",
+          "weight": 0.01691
+        },
+        {
+          "token": "being",
+          "weight": 0.01591
+        }
+      ],
+      "shap": [
+        {
+          "token": "struggling",
+          "weight": 0.03499
+        },
+        {
+          "token": "inside",
+          "weight": 0.02189
+        },
+        {
+          "token": "to",
+          "weight": -0.01324
+        },
+        {
+          "token": "in",
+          "weight": -0.01323
+        },
+        {
+          "token": "be",
+          "weight": -0.01174
+        },
+        {
+          "token": "how",
+          "weight": -0.01018
+        },
+        {
+          "token": "not",
+          "weight": 0.00947
+        },
+        {
+          "token": "who",
+          "weight": -0.00896
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.1815,
+      "shap_faithfulness_drop": -0.0091
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "survivorsofabuse",
+      "true_label": 0,
+      "pred_label": 0,
+      "prob_stress": 0.1249,
+      "is_correct": true,
+      "excerpt": "yo? awww!\u201d* you downplayed what you did. you looked at my hurt as a cute and lovable thing. this wasn\u2019t the first time you reacted like this. whenever i told you the way you used to make me feel or if i reminded you of a situation in which you were abusive, yo...",
+      "lime": [
+        {
+          "token": "hurt",
+          "weight": 0.11878
+        },
+        {
+          "token": "cute",
+          "weight": -0.10719
+        },
+        {
+          "token": "abusive",
+          "weight": 0.07065
+        },
+        {
+          "token": "first",
+          "weight": -0.0696
+        },
+        {
+          "token": "looked",
+          "weight": -0.05099
+        },
+        {
+          "token": "you",
+          "weight": 0.04993
+        },
+        {
+          "token": "yo",
+          "weight": -0.04742
+        },
+        {
+          "token": "this",
+          "weight": 0.03059
+        }
+      ],
+      "shap": [
+        {
+          "token": "abusive",
+          "weight": 0.22078
+        },
+        {
+          "token": "hurt",
+          "weight": 0.0443
+        },
+        {
+          "token": "cute",
+          "weight": -0.02603
+        },
+        {
+          "token": "reminded",
+          "weight": -0.02463
+        },
+        {
+          "token": "the",
+          "weight": -0.02189
+        },
+        {
+          "token": "were",
+          "weight": -0.01613
+        },
+        {
+          "token": "thing",
+          "weight": -0.0154
+        },
+        {
+          "token": "a",
+          "weight": -0.01164
+        }
+      ],
+      "jaccard_top5": 0.4286,
+      "lime_faithfulness_drop": 0.3973,
+      "shap_faithfulness_drop": 0.2012
+    },
+    {
+      "model_id": "distilbert",
+      "subreddit": "ptsd",
+      "true_label": 0,
+      "pred_label": 0,
+      "prob_stress": 0.0189,
+      "is_correct": true,
+      "excerpt": "i took the time to write this, so i'm going to share it with you all anyway. hopefully someone will read about my struggles and feel a little less alone. if it doesn't help anyone, its at least helped me to finally share a little of what i've been through. tha...",
+      "lime": [
+        {
+          "token": "you",
+          "weight": -0.01586
+        },
+        {
+          "token": "about",
+          "weight": -0.01368
+        },
+        {
+          "token": "my",
+          "weight": 0.01339
+        },
+        {
+          "token": "thank",
+          "weight": -0.0117
+        },
+        {
+          "token": "anyone",
+          "weight": -0.01157
+        },
+        {
+          "token": "took",
+          "weight": -0.01085
+        },
+        {
+          "token": "struggles",
+          "weight": 0.01043
+        },
+        {
+          "token": "to",
+          "weight": 0.00999
+        }
+      ],
+      "shap": [
+        {
+          "token": "share",
+          "weight": -0.02398
+        },
+        {
+          "token": "i'",
+          "weight": 0.02157
+        },
+        {
+          "token": "you",
+          "weight": -0.01903
+        },
+        {
+          "token": "thank",
+          "weight": -0.01825
+        },
+        {
+          "token": "read",
+          "weight": -0.018
+        },
+        {
+          "token": "struggles",
+          "weight": 0.01767
+        },
+        {
+          "token": "with",
+          "weight": -0.01241
+        },
+        {
+          "token": "m",
+          "weight": 0.01056
+        }
+      ],
+      "jaccard_top5": 0.25,
+      "lime_faithfulness_drop": 0.0026,
+      "shap_faithfulness_drop": 0.0087
+    }
+  ]
+}

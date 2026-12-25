@@ -1,0 +1,106 @@
+{
+  "model_id": "distilbert",
+  "config": {
+    "model_name": "distilbert-base-uncased",
+    "max_len": 160,
+    "batch_size": 16,
+    "eval_batch_size": 32,
+    "epochs": 3,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1
+  },
+  "preprocessing": "minimal",
+  "device": "cuda",
+  "primary_seed": 42,
+  "seed_results": [
+    {
+      "seed": 42,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.8235,
+      "train_sec": 128.393,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5305,
+          "val_loss": 0.4808,
+          "val_macro_f1": 0.7618
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3361,
+          "val_loss": 0.4223,
+          "val_macro_f1": 0.8113
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2144,
+          "val_loss": 0.4641,
+          "val_macro_f1": 0.8235
+        }
+      ],
+      "device": "cuda",
+      "amp_fp16": true
+    },
+    {
+      "seed": 123,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.841,
+      "train_sec": 181.249,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5404,
+          "val_loss": 0.3956,
+          "val_macro_f1": 0.841
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3497,
+          "val_loss": 0.3999,
+          "val_macro_f1": 0.8318
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2329,
+          "val_loss": 0.4371,
+          "val_macro_f1": 0.8267
+        }
+      ],
+      "device": "cuda",
+      "amp_fp16": true
+    },
+    {
+      "seed": 2026,
+      "best_epoch": 1,
+      "best_val_macro_f1": 0.8305,
+      "train_sec": 149.17,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5409,
+          "val_loss": 0.4049,
+          "val_macro_f1": 0.8305
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3491,
+          "val_loss": 0.3946,
+          "val_macro_f1": 0.8251
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2318,
+          "val_loss": 0.4373,
+          "val_macro_f1": 0.8261
+        }
+      ],
+      "device": "cuda",
+      "amp_fp16": true
+    }
+  ],
+  "val_macro_f1_mean": 0.8317,
+  "val_macro_f1_std": 0.0088,
+  "primary_train_sec": 128.393,
+  "model_size_mb": 256.105
+}
